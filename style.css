@@ -1,0 +1,96 @@
+* {
+    box-sizing: border-box;
+}
+ body {
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    font-family: system-ui, -apple-system, sans-serif;
+    background-color: #f3e6d0;
+    color: #2d3b2f;
+    background:
+    radial-gradient(circle at 18% 22%, rgba(255, 255, 255, 0.85) 0 60px, transparent 61px),
+    radial-gradient(circle at 24% 20%, rgba(255, 255, 255, 0.9) 0 48px, transparent 49px),
+    radial-gradient(circle at 82% 18%, rgba(255, 255, 255, 0.85) 0 70px, transparent 71px),
+    radial-gradient(circle at 75% 22%, rgba(255, 255, 255, 0.8) 0 50px, transparent 51px),
+    radial-gradient(circle at 12% 78%, rgba(255, 255, 255, 0.75) 0 85px, transparent 86px),
+    linear-gradient(to bottom, #b8e1ff 0%, #e4f4ff 100%);
+ }
+.container {
+  width: 100%;
+  max-width: 720px;
+  padding: 20px;
+  text-align: left;
+}
+.weather-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    padding: 24px 0 18px;
+    border-bottom: 1px solid rgba(45, 59, 47, 0.15);
+}
+#city-name {
+    margin: 0 0 4px;
+    font-size: 1.5rem;
+}
+#temperature {
+  margin: 0;
+  font-size: 3.2rem;
+  font-weight: 300;
+  line-height: 1;
+}
+#condition {
+  margin: 6px 0 0;
+  font-size: 1.05rem;
+  opacity: 0.8;
+}
+.weather-stats p {
+  margin: 4px 0;
+  font-size: 0.9rem;
+  text-align: right;
+  opacity: 0.85;
+}
+.graph-tabs {
+  display: flex;
+  gap: 20px;
+  border-bottom: 1px solid rgba(45, 59, 47, 0.15);
+  margin-top: 16px;
+}
+.tab {
+  background: none;
+  border: none;
+  padding: 10px 0;
+  font-size: 0.95rem;
+  color: #2d3b2f;
+  opacity: 0.65;
+  cursor: pointer;
+  border-bottom: 2px solid transparent;
+}
+.tab.active {
+  opacity: 1;
+  font-weight: 600;
+  border-bottom-color: #2d3b2f;
+}
+.graph-area {
+  padding: 16px 0;
+  border-bottom: 1px solid rgba(45, 59, 47, 0.15);
+}
+#weather-graph {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+.daily-strip {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  padding-top: 16px;
+  overflow-x: auto;
+}
+
+
+
+
