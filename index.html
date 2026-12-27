@@ -15,16 +15,35 @@
                 <button type="submit">Get the Forecast</button>
             </form>
             <p id="weather-status" class="status"></p>
-            <section id="current-weather" class="weather-data">
-                <h2 id="city-name">City name</h2>
-                <p id="temperature">--°C⋆˙⟡</p>
-                <p id="condition">Condition</p>      
-            </section>
-            <section id="forecast" class="forecast-data">
-                <h3>5-day Forecast</h3>
-                <div id="forecast-cards" class="forecast-cards">
-                </div>
-            </section>
+           <section id="current-weather" class="weather-header">
+         <div>
+    <h2 id="city-name">City name </h2>
+    <p id="temperature">--°C</p>
+    <p id="condition">Condition</p>
+  </div>
+  <div class="weather-stats">
+    <p>Precipitation: <span id="precip">--%</span></p>
+    <p>Humidity: <span id="humidity">--%</span></p>
+    <p>Wind: <span id="wind">-- km/h</span></p>
+  </div>
+</section>
+<div class="graph-tabs">
+  <button type="button" class="tab active" data-tab="temp">Temperature</button>
+  <button type="button" class="tab" data-tab="precip">Precipitation</button>
+  <button type="button" class="tab" data-tab="wind">Wind</button>
+</div>
+<section class="graph-area">
+  <svg id="weather-graph" viewBox="0 0 680 180"></svg>
+</section>
+<section id="forecast" class="forecast-row">
+  <div id="forecast-cards" class="daily-strip"></div>
+</section>
         </main>
     </body>
 </html>
+
+
+
+
+
+
